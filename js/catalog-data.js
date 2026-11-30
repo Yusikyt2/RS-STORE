@@ -1,15 +1,14 @@
 window.RSTORE_APPS = [
   {
-    "name": "IPAStudio",
+    "name": "LiquidGlassSettings",
     "version": "1.1.1",
     "build": "40",
     "ios": "16.0",
-    "size": 2487640,
-    "file": "apps/IPAStudio-1.1.1.ipa",
-    "icon": "assets/icons/webtoipa.png",
+    "size": 209452,
+    "file": "apps/LiquidGlassSettings-1.1.1.ipa",
+    "icon": "assets/icons/liquidglasssettings.png",
     "status": "Release",
-    "otaReady": false,
-    "trailer": "https://youtu.be/PJw2ippwb8U?si=pfQM6TkLuAEPFzzO",
-    "description": "Создавай собственные IPA-приложения прямо на iPhone."
+    "otaReady": true,
+    "description": "LiquidGlassSettings для iPhone и iPad."
   }
 ];

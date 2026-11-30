@@ -11,19 +11,19 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://YOUR-PROJECT.pages.dev/apps/IPAStudio-1.1.1.ipa</string>
+					<string>https://r-store-direct.pages.dev/apps/LiquidGlassSettings-1.1.1.ipa</string>
 				</dict>
 			</array>
 			<key>metadata</key>
 			<dict>
 				<key>bundle-identifier</key>
-				<string>com.webtoipa.builder</string>
+				<string>com.cd-rail.zhct</string>
 				<key>bundle-version</key>
 				<string>40</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>
-				<string>IPAStudio</string>
+				<string>LiquidGlassSettings</string>
 			</dict>
 		</dict>
 	</array>
