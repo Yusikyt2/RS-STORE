@@ -1,0 +1,5 @@
+/manifest.plist
+  Content-Type: application/xml
+  Cache-Control: no-cache
+/apps/*
+  Content-Type: application/octet-stream
